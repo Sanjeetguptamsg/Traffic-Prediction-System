@@ -1,0 +1,46 @@
+{
+  "sequence_length": 15,
+  "features": [
+    "vehicle_count",
+    "avg_speed",
+    "speed_std",
+    "min_speed",
+    "max_speed",
+    "vehicle_count_2w",
+    "vehicle_count_lmv",
+    "vehicle_count_hmv",
+    "hour_first",
+    "day_of_week_first",
+    "month_first",
+    "is_weekend_first",
+    "is_peak_hour_first",
+    "hour_sin_first",
+    "hour_cos_first",
+    "day_sin_first",
+    "day_cos_first",
+    "month_sin_first",
+    "month_cos_first",
+    "vehicle_count_rolling_mean",
+    "vehicle_count_rolling_std",
+    "vehicle_count_lag_1",
+    "vehicle_count_lag_5",
+    "vehicle_count_lag_15",
+    "vehicle_count_change",
+    "vehicle_count_change_rate",
+    "is_extreme_high",
+    "is_extreme_low"
+  ],
+  "scaler_type": "RobustScaler",
+  "model_type": "Enhanced_Bidirectional_LSTM",
+  "test_metrics": {
+    "mae": 3.72192120552063,
+    "rmse": 5.955395843648096,
+    "r2": 0.8559319376945496
+  },
+  "extreme_metrics": {
+    "mae": 10.742327690124512,
+    "rmse": 13.511071080711805,
+    "r2": 0.6103661060333252,
+    "count": 2197
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "sequence_length": 10,
+  "feature_columns": [
+    "vehicle_count",
+    "avg_speed",
+    "vehicle_count_2w",
+    "vehicle_count_lmv",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_peak_hour"
+  ],
+  "test_mae": 5.380672454833984,
+  "test_rmse": 7.704816466168662,
+  "test_r2": 0.8994606733322144
+}

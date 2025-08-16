@@ -1,0 +1,58 @@
+{
+  "junction_name": "Shashi Chowk",
+  "sequence_length": 10,
+  "feature_columns": [
+    "vehicle_count",
+    "avg_speed",
+    "vehicle_count_2w",
+    "vehicle_count_lmv",
+    "vehicle_count_hmv",
+    "vehicle_count_unknown",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_peak_hour"
+  ],
+  "num_features": 10,
+  "training_data_shape": [
+    25743,
+    13
+  ],
+  "test_data_shape": [
+    3958,
+    13
+  ],
+  "model_architecture": {
+    "layers": [
+      "LSTM(128)",
+      "Dropout(0.2)",
+      "LSTM(128)",
+      "Dropout(0.2)",
+      "LSTM(64)",
+      "Dropout(0.2)",
+      "Dense(32)",
+      "Dense(16)",
+      "Dense(1)"
+    ],
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "mse"
+  },
+  "performance": {
+    "train_mae": 2.8404524326324463,
+    "train_rmse": 4.209810406907819,
+    "train_r2": 0.9215875864028931,
+    "val_mae": 3.007206916809082,
+    "val_rmse": 4.447958643028046,
+    "val_r2": 0.9126503467559814,
+    "test_mae": 3.1500377655029297,
+    "test_rmse": 4.711653065148498,
+    "test_r2": 0.9140365123748779
+  },
+  "training_info": {
+    "epochs_trained": 39,
+    "final_train_loss": 17.413610458374023,
+    "final_val_loss": 21.59433364868164,
+    "test_sheet_excluded": "2025-07-07"
+  }
+}
